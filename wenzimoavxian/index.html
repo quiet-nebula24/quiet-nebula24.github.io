@@ -1,0 +1,891 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文字摹av线_文字摹av线在线设计_文字摹av线排版工具</title>
+<meta name="description" content="文字摹av线专注文字摹av线在线设计与排版，提供文字摹av线模板、字体搭配、版式校色与团队协作，助力品牌快速完成高质量视觉内容。">
+<meta name="keywords" content="文字摹av线,文字摹av线在线设计,文字摹av线排版工具">
+<meta name="author" content="文字摹av线">
+<link rel="canonical" href="https://www.wenzimaoavxian.example/">
+<meta property="og:title" content="文字摹av线_文字摹av线在线设计_文字摹av线排版工具">
+<meta property="og:description" content="文字摹av线专注文字摹av线在线设计与排版，提供文字摹av线模板、字体搭配、版式校色与团队协作，助力品牌快速完成高质量视觉内容。">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.wenzimaoavxian.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "文字摹av线",
+  "url": "https://www.wenzimaoavxian.example/",
+  "logo": "https://www.wenzimaoavxian.example/logo.svg",
+  "description": "文字摹av线是一个面向品牌与内容的文字摹av线在线设计与排版平台，提供模板、字体搭配、版式校色和协作审阅。",
+  "foundingDate": "2019-05-18",
+  "sameAs": [
+    "https://weibo.com/wenzimaoavxian",
+    "https://www.xiaohongshu.com/wenzimaoavxian"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "hello@wenzimaoavxian.example",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f5d8a;
+  --brand-deep:#1d3f61;
+  --accent:#d9822b;
+  --accent-soft:#f5b971;
+  --ink:#172232;
+  --ink-2:#3c4c60;
+  --muted:#6d7d90;
+  --line:#dfe6ee;
+  --bg:#f4f7fa;
+  --card:#ffffff;
+  --ok:#2e7d5b;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(23,34,50,.08);
+  --shadow-hover:0 14px 34px rgba(23,34,50,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.28rem;letter-spacing:.02em;color:var(--brand-deep);text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(47,93,138,.35);
+}
+.logo small{display:block;font-size:.68rem;font-weight:600;color:var(--muted);letter-spacing:.16em}
+.main-nav{margin-left:auto}
+.nav-list{display:flex;list-style:none;margin:0;padding:0;gap:.15rem;align-items:center}
+.nav-list a{
+  display:block;padding:.5rem .72rem;border-radius:8px;color:var(--ink-2);
+  font-size:.94rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:#eaf1f8;color:var(--brand-deep);text-decoration:none}
+.nav-list a:active{background:#dbe8f5}
+.nav-toggle{
+  display:none;margin-left:auto;background:#eef3f8;border:1px solid var(--line);
+  color:var(--brand-deep);font-weight:700;border-radius:10px;padding:.5rem .9rem;cursor:pointer;
+}
+.header-cta{display:inline-block;margin-left:.4rem;padding:.55rem 1.05rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.92rem;box-shadow:0 4px 12px rgba(47,93,138,.3)}
+.header-cta:hover{background:var(--brand-deep);text-decoration:none}
+
+/* hero */
+.hero{
+  position:relative;color:#eef4fa;overflow:hidden;
+  background:linear-gradient(120deg,#1b3a58 0%,#2f5d8a 55%,#3f7ba8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(217,130,43,.42),transparent 46%),
+             radial-gradient(circle at 8% 88%,rgba(120,190,220,.35),transparent 42%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;gap:2rem;padding:3.6rem 0 3.2rem;grid-template-columns:1.1fr .9fr;align-items:center}
+.eyebrow{display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;color:var(--accent-soft);
+  border:1px solid rgba(245,185,113,.55);border-radius:999px;padding:.28rem .9rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.28;margin:0 0 1rem;font-weight:800;letter-spacing:.01em}
+.hero p.lead{font-size:1.06rem;color:#d3e2f0;max-width:38em;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;border:none;cursor:pointer;font:inherit;font-weight:700;
+  padding:.8rem 1.5rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#241405;box-shadow:0 6px 18px rgba(217,130,43,.42)}
+.btn-primary:hover{transform:translateY(-2px);background:var(--accent-soft);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.42)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem;max-width:430px}
+.hero-stats div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.7rem .8rem}
+.hero-stats strong{display:block;font-size:1.25rem;color:#fff}
+.hero-stats span{font-size:.78rem;color:#c8daea}
+.hero-visual{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:18px;padding:.7rem;box-shadow:0 20px 50px rgba(10,26,42,.35);
+}
+.hero-visual img{border-radius:12px}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6rem;font-weight:800;color:var(--brand-deep);letter-spacing:.01em}
+.sec-head p{margin:0;color:var(--ink-2)}
+.alt-bg{background:#fff;border-block:1px solid var(--line)}
+
+/* feature grid */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c6d8e9}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-deep)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.2rem;
+  background:linear-gradient(135deg,#e8f1f9,#fdf1e2);color:var(--brand);margin-bottom:.8rem;
+  border:1px solid var(--line);
+}
+.card-tag{display:inline-block;font-size:.74rem;font-weight:700;color:var(--brand);background:#eaf2fa;
+  border-radius:999px;padding:.18rem .7rem;margin-bottom:.5rem}
+.card-media{border-radius:10px;overflow:hidden;margin-bottom:.9rem;border:1px solid var(--line)}
+.card-media img{aspect-ratio:16/10;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.05)}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.88rem;
+  font-weight:600;padding:.42rem 1rem;border-radius:999px;cursor:pointer;transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(47,93,138,.28)}
+.search-wrap{position:relative;margin-left:auto;min-width:min(100%,250px)}
+.search-wrap input{
+  width:100%;font:inherit;font-size:.92rem;padding:.5rem .9rem .5rem 2.1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.search-wrap input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,138,.16)}
+.search-wrap::before{content:"⌕";position:absolute;left:.8rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1rem}
+.filter-empty{
+  display:none;text-align:center;padding:1.6rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--muted);background:#fff;
+}
+
+/* works */
+.work-card{display:flex;flex-direction:column;height:100%}
+.work-card .meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.78rem;color:var(--muted);margin-top:auto;padding-top:.8rem}
+.work-actions{display:flex;gap:.5rem;margin-top:.8rem;flex-wrap:wrap}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font:inherit;font-size:.82rem;font-weight:600;
+  padding:.34rem .8rem;border-radius:999px;cursor:pointer;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand)}
+.mini-btn.liked{background:#fdeee0;border-color:var(--accent);color:#a2560e}
+.mini-btn.faved{background:#e7f4ec;border-color:var(--ok);color:var(--ok)}
+
+/* timeline / process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem 1.2rem;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-16px;left:1.2rem;width:34px;height:34px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;display:grid;place-items:center;
+  box-shadow:0 6px 14px rgba(47,93,138,.35);
+}
+.step h3{margin:.6rem 0 .4rem;font-size:1rem;color:var(--brand-deep)}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* case / article */
+.article-layout{display:grid;grid-template-columns:1.55fr 1fr;gap:1.6rem;align-items:start}
+.story{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.story h3{margin-top:0;color:var(--brand-deep);font-size:1.15rem}
+.story p{color:var(--ink-2);font-size:.96rem}
+.story ul{padding-left:1.2rem;color:var(--ink-2);font-size:.95rem}
+.story li{margin-bottom:.35rem}
+.side-card{background:linear-gradient(160deg,#223f5c,#2f5d8a);color:#e6eff8;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow)}
+.side-card h3{margin-top:0;color:#fff;font-size:1.05rem}
+.side-card p{font-size:.92rem;color:#cfe0ef}
+.side-card .num{font-size:1.8rem;font-weight:800;color:var(--accent-soft);display:block}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:.7rem}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:0;overflow:hidden;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:#bdd4e8;box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;list-style:none;padding:1rem 1.2rem;font-weight:700;color:var(--brand-deep);
+  display:flex;align-items:center;gap:.7rem;font-size:.98rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::before{
+  content:"+";flex:0 0 auto;width:24px;height:24px;border-radius:6px;background:#eaf2fa;color:var(--brand);
+  display:grid;place-items:center;font-weight:800;font-size:1rem;transition:transform .2s,background .2s;
+}
+details.faq[open] summary::before{content:"–";background:var(--brand);color:#fff}
+details.faq .faq-body{padding:0 1.2rem 1.1rem 3.1rem;color:var(--ink-2);font-size:.94rem}
+details.faq summary:hover{background:#f6fafd}
+
+/* footer */
+.site-footer{background:#172a3d;color:#b9cbdc;padding:3rem 0 1.4rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#b9cbdc}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;color:#8fa5b8;font-size:.84rem;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#172232;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);transition:opacity .25s,transform .25s;z-index:300;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,26,38,.62);display:none;align-items:center;justify-content:center;
+  padding:1.2rem;z-index:400;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{margin:.2rem 0 .7rem;color:var(--brand-deep)}
+.modal p{color:var(--ink-2);font-size:.94rem;margin:.4rem 0}
+.modal-close{
+  float:right;border:none;background:#eef3f8;color:var(--ink-2);width:32px;height:32px;border-radius:50%;
+  cursor:pointer;font-size:1.05rem;font-weight:700;
+}
+.modal-close:hover{background:#dde8f2}
+.field{margin:.7rem 0}
+.field label{display:block;font-size:.86rem;font-weight:700;color:var(--ink-2);margin-bottom:.3rem}
+.field input,.field textarea{
+  width:100%;font:inherit;font-size:.94rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;background:#fbfdff;
+}
+.field input:focus,.field textarea:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,93,138,.14)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;box-shadow:0 8px 22px rgba(47,93,138,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:250;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.8rem 0}
+  .hero-visual{order:-1;max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr);row-gap:2rem}
+  .article-layout{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .header-cta{display:none}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 12px 26px rgba(23,34,50,.12);display:none;padding:.6rem 1.2rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .nav-list{flex-direction:column;align-items:stretch;gap:.1rem}
+  .nav-list a{padding:.72rem .6rem;border-radius:8px}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  .search-wrap{margin-left:0;width:100%}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  section{padding:2.6rem 0}
+  .footer-grid{grid-template-columns:1fr}
+  .site-footer{padding-top:2.2rem}
+}
+@media (max-width:420px){
+  body{font-size:15px}
+  .logo{font-size:1.1rem}
+  .logo small{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="文字摹av线 首页">
+      <span class="logo-mark" aria-hidden="true">摹</span>
+      <span>文字摹av线<small>MAO · TYPE STUDIO</small></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul class="nav-list">
+        <li><a href="#features">核心能力</a></li>
+        <li><a href="#works">设计案例</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#insight">行业观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">预约演示</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">文字摹av线 · 品牌文字视觉平台</span>
+        <h1>文字摹av线：让每一行文案拥有可被记住的版式</h1>
+        <p class="lead">文字摹av线把字体选择、字号层级、字距行距、色彩对比与留白节奏纳入同一套工作台。无论是品牌主视觉、活动海报、电商详情页，还是社交媒体长图，都能在文字摹av线的在线设计中完成从草稿到交付的完整流程。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览设计案例</a>
+          <a class="btn btn-ghost" href="#contact">获取排版建议</a>
+        </div>
+        <div class="hero-stats" aria-label="平台概览数据">
+          <div><strong>3200+</strong><span>可复用文字版式</span></div>
+          <div><strong>180+</strong><span>中英文字体组合</span></div>
+          <div><strong>98%</strong><span>客户方案一次通过</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=900&q=70" width="900" height="600" alt="文字摹av线工作台中的文字排版与字体层级示意" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <h2>文字摹av线的四项核心能力</h2>
+        <p>文字摹av线并不追求堆叠特效，而是把排版的判断标准沉淀成可执行的步骤：先确定信息优先级，再确定字体气质，最后用字距、行距和色彩控制阅读节奏。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">Aa</div>
+          <span class="card-tag">字体匹配</span>
+          <h3>字体气质与品牌调性对齐</h3>
+          <p>文字摹av线内置中英文字体搭配库，按典雅、科技、手作、稳重、轻盈五类气质分组。系统会依据应用场景给出推荐组合，并标注授权范围，避免实际落地时的版权风险。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⇕</div>
+          <span class="card-tag">层级控制</span>
+          <h3>字号层级与阅读节奏</h3>
+          <p>从 1.25 模数到 1.6 模数，文字摹av线提供多档层级方案，自动计算标题、副标题、正文、注释四层字号。行距按字号比例的 1.5 至 1.8 倍给出建议值，长文阅读更轻松。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">◧</div>
+          <span class="card-tag">版式校色</span>
+          <h3>对比度检测与留白配比</h3>
+          <p>文字摹av线会对文字与背景的对比度进行实时检测，低于 4.5:1 的组合会被标记提醒。同时给出留白比例建议，让画面在信息密度与呼吸感之间取得平衡。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⧉</div>
+          <span class="card-tag">协作审阅</span>
+          <h3>团队批注与版本留痕</h3>
+          <p>设计稿、文案稿可并行编辑，评审意见按段落定位，修改历史完整保留。文字摹av线支持导出带标注的审阅稿，让市场、产品与设计三方在同一份文本上达成一致。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">⌘</div>
+          <span class="card-tag">多端交付</span>
+          <h3>一次排版，多端自适应</h3>
+          <p>文字摹av线会依据画布尺寸自动重排字级与间距，输出适配竖版海报、横版横幅、移动端长图的比例版本，减少重复调整的工作量。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">✦</div>
+          <span class="card-tag">模板复用</span>
+          <h3>可沉淀的品牌文字规范</h3>
+          <p>完成一次排版后，文字摹av线可将其保存为品牌规范模板。后续新素材调用时自动继承字体、字号、色彩与间距设定，让跨渠道表达保持一致。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="works">
+    <div class="container">
+      <div class="sec-head">
+        <h2>文字摹av线设计案例精选</h2>
+        <p>以下案例来自文字摹av线在不同行业的实际排版项目，覆盖品牌周年、新品发布、线下展陈与社交传播等场景。可按类别筛选，也可用关键词快速定位。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="brand">品牌识别</button>
+        <button class="chip" data-filter="poster">活动海报</button>
+        <button class="chip" data-filter="social">社交传播</button>
+        <div class="search-wrap">
+          <label class="skip-link" for="workSearch">搜索案例</label>
+          <input type="search" id="workSearch" placeholder="搜索案例关键词…" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="grid grid-3" id="workGrid">
+        <article class="card work-card" data-cat="brand" data-key="青禾茶事 品牌 字体 改版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="青禾茶事品牌文字摹av线改版后的门店主视觉" loading="lazy">
+          </div>
+          <span class="card-tag">品牌识别</span>
+          <h3>青禾茶事 · 品牌字标与导视系统</h3>
+          <p>为茶饮品牌重建字标层级，主字标采用笔画收敛的宋体骨架，辅助信息改用无衬线体，解决了原有导视图上远距离辨认困难的问题。</p>
+          <div class="meta"><span>2023 · 字体 3 套</span><span>· 交付 26 项物料</span></div>
+          <div class="work-actions">
+            <button class="mini-btn like" type="button" data-count="128">👍 点赞 <span class="n">128</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="poster" data-key="城市阅读节 海报 版式 文字摹av线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="城市阅读节活动海报中的文字摹av线层级排版" loading="lazy">
+          </div>
+          <span class="card-tag">活动海报</span>
+          <h3>城市阅读节 · 系列主视觉排版</h3>
+          <p>采用纵向错落的主标题与横向信息条，形成视觉上的阅读路径。文字摹av线将三十余条活动信息压缩进四级层级，远看有节奏，近看有细节。</p>
+          <div class="meta"><span>2024 · 海报 12 张</span><span>· 线上阅读量 46 万</span></div>
+          <div class="work-actions">
+            <button class="mini-btn like" type="button" data-count="214">👍 点赞 <span class="n">214</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="social" data-key="山野露营 长图 社交 文字摹av线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1471115853179-bb1d604434e0?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="山野露营品牌社交长图中的文字摹av线竖版排版" loading="lazy">
+          </div>
+          <span class="card-tag">社交传播</span>
+          <h3>山野露营 · 社交长图文字系统</h3>
+          <p>针对移动端阅读习惯，文字摹av线将正文行宽收窄至 22 字以内，放大关键价格与时间节点，使长图在信息流中具备更强的停留率。</p>
+          <div class="meta"><span>2024 · 长图 18 组</span><span>· 收藏率提升 31%</span></div>
+          <div class="work-actions">
+            <button class="mini-btn like" type="button" data-count="96">👍 点赞 <span class="n">96</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="brand" data-key="桁架科技 年报 品牌 报告 排版">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="桁架科技年度报告中的文字摹av线数据版式" loading="lazy">
+          </div>
+          <span class="card-tag">品牌识别</span>
+          <h3>桁架科技 · 年度报告文字版式</h3>
+          <p>长文档排版的难点在于多层级的稳定输出。文字摹av线为报告建立固定网格，数据段落以窄栏呈现，叙述段落保留舒展行距，整体阅读更连贯。</p>
+          <div class="meta"><span>2023 · 报告 96 页</span><span>· 复用模板 14 个</span></div>
+          <div class="work-actions">
+            <button class="mini-btn like" type="button" data-count="152">👍 点赞 <span class="n">152</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="poster" data-key="城市漫游 展陈 字体 文字摹av线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="城市漫游主题展陈中的文字摹av线空间导视排版" loading="lazy">
+          </div>
+          <span class="card-tag">活动海报</span>
+          <h3>城市漫游计划 · 展陈文字与导视</h3>
+          <p>为小型主题展补齐墙面文字与地面引导字。文字摹av线依据观看距离调整字号与笔画粗细，确保在两米与八米两个距离上都能清晰辨识。</p>
+          <div class="meta"><span>2024 · 展区 9 处</span><span>· 现场导视 32 块</span></div>
+          <div class="work-actions">
+            <button class="mini-btn like" type="button" data-count="77">👍 点赞 <span class="n">77</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card work-card" data-cat="social" data-key="海岸咖啡 节日 海报 文字摹av线">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=640&q=70" width="640" height="400" alt="海岸咖啡节日营销图中的文字摹av线字体搭配" loading="lazy">
+          </div>
+          <span class="card-tag">社交传播</span>
+          <h3>海岸咖啡 · 节日营销文字包</h3>
+          <p>统一节日短句的字重与断行位置，让同一句文案在横幅、卡片与评论贴纸中保持相同气质，减少临时改稿造成的视觉割裂。</p>
+          <div class="meta"><span>2024 · 节日 6 档</span><span>· 物料 54 件</span></div>
+          <div class="work-actions">
+            <button class="mini-btn like" type="button" data-count="183">👍 点赞 <span class="n">183</span></button>
+            <button class="mini-btn fav" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <p class="filter-empty" id="filterEmpty" role="status">没有匹配的案例，请更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="process" class="alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <h2>文字摹av线的四步服务流程</h2>
+        <p>文字摹av线把一次完整的排版合作拆成四个可交付节点，每个节点都有明确的产出物与确认方式，便于项目排期与团队协作。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>信息梳理</h3>
+          <p>整理需要呈现的文案、数据与图片，标出核心信息、辅助信息与可选信息，确定阅读优先级与版面容量。</p>
+        </div>
+        <div class="step">
+          <h3>字体定调</h3>
+          <p>依据品牌既有资产与应用场景，选择主字体与辅助字体，确定字重、字距与行距基准，形成可复用的文字规则。</p>
+        </div>
+        <div class="step">
+          <h3>版式搭建</h3>
+          <p>在文字摹av线工作台中搭建网格与层级，完成初版排版，并对对比度、留白比例与断行位置进行逐项校正。</p>
+        </div>
+        <div class="step">
+          <h3>交付与沉淀</h3>
+          <p>输出多尺寸成品与规范说明，梳理可复用的模板参数，方便后续延展物料保持一致的视觉表达。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="container">
+      <div class="sec-head">
+        <h2>关于文字摹av线的行业观察</h2>
+        <p>在过去一年的项目复盘中，我们整理出一些与文字排版直接相关的变化。它们并不指向单一结论，但对内容团队如何安排工作节奏有帮助。</p>
+      </div>
+      <div class="article-layout">
+        <article class="story">
+          <h3>为什么文字层级比装饰元素更容易建立信任</h3>
+          <p>当信息量增加时，用户往往先找到标题，再找到与自己相关的那一句。文字摹av线在多个项目中发现，标题与正文的字号比维持在 1.8 至 2.4 倍之间时，读者的查找路径最顺畅；一旦差距过大，副标题反而会被跳过，造成信息断层。</p>
+          <p>另一个常见问题是行宽。中文正文每行控制在 20 至 28 字之间阅读负担最低，超过 36 字后，眼睛在换行时容易丢失位置。文字摹av线在社交长图类项目中通常会把文本框宽度先行锁定，再调整字号，这样比先定字号再挤文字更省时间。</p>
+          <ul>
+            <li>主标题、副标题、正文、注释四层足够应对多数场景，层级再多会让读者犹豫。</li>
+            <li>强调信息优先使用字重与色彩，其次才考虑放在色块上，避免对比度检测不通过。</li>
+            <li>数字与中文混排时，单独为数字留出容错空间，可减少小数点被误读的几率。</li>
+            <li>同一套物料中，注释字号尽量保持一致，避免读者猜测不同注释的权重。</li>
+          </ul>
+          <p>这些规则并不新鲜，但把它们写进模板、让新成员直接调用，效果远好于每次口头提醒。文字摹av线的模板价值，也正体现在这种一致性上。</p>
+        </article>
+        <aside>
+          <div class="side-card">
+            <h3>文字摹av线 2025 年度数据</h3>
+            <p><span class="num">312</span>家企业在文字摹av线建立品牌文字规范</p>
+            <p><span class="num">4.7</span>万次模板调用，覆盖海报、长图与报告</p>
+            <p><span class="num">1.6×</span>层级模数最常用，兼顾紧凑与呼吸感</p>
+            <p>数据统计周期为 2024 年 12 月至 2025 年 11 月，由文字摹av线项目后台汇总。</p>
+          </div>
+          <div class="side-card" style="margin-top:1.2rem;background:linear-gradient(160deg,#2b2118,#4a3320)">
+            <h3>适用场景</h3>
+            <p>品牌字标与导视、活动主视觉、电商详情页、社交长图、企业报告、展会物料，均可用文字摹av线完成排版与校色。</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt-bg">
+    <div class="container">
+      <div class="sec-head">
+        <h2>文字摹av线常见问题</h2>
+        <p>以下问题来自客户咨询与项目沟通中的高频疑问，涉及授权、协作、交付格式与适配方案。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>文字摹av线推荐的字体是否包含商用授权？</summary>
+          <div class="faq-body">文字摹av线在字体库中标注了每款字体的授权范围与适用渠道。项目交付时，我们会附上所用的字体清单与授权说明；涉及定制字标的项目，字标部分的版权归属会在合同中单独约定。</div>
+        </details>
+        <details class="faq">
+          <summary>团队如何参与文字摹av线的审阅流程？</summary>
+          <div class="faq-body">可邀请多位成员进入同一版本，评审意见按段落定位并保留记录。审阅稿支持标注导出，方便未接入的同事在会议中查看修改建议。</div>
+        </details>
+        <details class="faq">
+          <summary>交付格式有哪些，是否支持再次编辑？</summary>
+          <div class="faq-body">常用交付格式包括可编辑源文件、通用图片格式与文字规范说明。可编辑源文件保留了文字层级与样式设定，方便后续延展新物料时直接修改。</div>
+        </details>
+        <details class="faq">
+          <summary>移动端适配需要额外排一套稿件吗？</summary>
+          <div class="faq-body">文字摹av线会依据画布比例自动重排字级与间距，输出适配竖版、横版与长图的比例版本。常规场景无需重新设计，只需确认断行位置与关键信息的可见性。</div>
+        </details>
+        <details class="faq">
+          <summary>短周期的项目能否使用文字摹av线？</summary>
+          <div class="faq-body">可以。对于三至五天内交付的紧凑项目，建议优先使用已验证的模板参数，并在信息梳理阶段压缩可选信息，以确保核心内容的呈现质量。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="sec-head">
+        <h2>开始一次文字摹av线排版合作</h2>
+        <p>告诉我们你的应用场景、物料数量与期望交付时间，我们会在一个工作日内回复初步建议与排期安排。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card">
+          <h3>联系方式</h3>
+          <p>邮箱：hello@wenzimaoavxian.example</p>
+          <p>工作时间：周一至周五 09:30–18:30</p>
+          <p>地址：城市创意园区 B 座 4 层文字摹av线工作室</p>
+          <p style="margin-top:1rem">你也可以复制本页链接，把案例与规范说明直接发给合作同事。</p>
+          <div class="work-actions">
+            <button class="mini-btn" id="copyLink" type="button">🔗 复制页面链接</button>
+            <button class="mini-btn" id="openModal" type="button">📮 提交需求</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>建议准备的资料</h3>
+          <ul style="padding-left:1.2rem;color:var(--ink-2);font-size:.95rem;margin:0">
+            <li>现有品牌视觉资产与字体使用情况</li>
+            <li>本次需要排版的文案与图片素材</li>
+            <li>物料尺寸、发布渠道与时间节点</li>
+            <li>可复用的往期物料，便于保持一致性</li>
+            <li>需要重点强调的信息与禁忌表达</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>文字摹av线</h4>
+        <p>专注文字摹av线在线设计与排版，为品牌提供字体搭配、层级控制、版式校色与协作审阅的一体化方案。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#top">返回顶部</a></li>
+          <li><a href="#features">核心能力</a></li>
+          <li><a href="#works">设计案例</a></li>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#insight">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务方向</h4>
+        <ul>
+          <li>品牌字标与导视排版</li>
+          <li>活动主视觉文字层级</li>
+          <li>电商与社交长图版式</li>
+          <li>企业报告多页排版</li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注与联系</h4>
+        <ul>
+          <li><a href="mailto:hello@wenzimaoavxian.example">hello@wenzimaoavxian.example</a></li>
+          <li>周一至周五 09:30–18:30</li>
+          <li>城市创意园区 B 座 4 层</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 文字摹av线 · 保留所有权利</span>
+      <span>文字摹av线在线设计 · 文字摹av线排版工具 · 品牌文字视觉平台</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提交排版需求</h3>
+    <p>填写基本信息后，我们会在一个工作日内与你联系，并给出初步版式建议。</p>
+    <form id="modalForm" novalidate>
+      <div class="field">
+        <label for="reqName">称呼</label>
+        <input id="reqName" name="name" type="text" placeholder="例如：陈女士" required>
+      </div>
+      <div class="field">
+        <label for="reqContact">联系邮箱</label>
+        <input id="reqContact" name="contact" type="email" placeholder="name@example.com" required>
+      </div>
+      <div class="field">
+        <label for="reqDesc">需求描述</label>
+        <textarea id="reqDesc" name="desc" rows="4" placeholder="物料类型、尺寸、数量与期望交付时间" required></textarea>
+      </div>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交需求</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 案例筛选 + 搜索联动 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-filter]'));
+  var workGrid = document.getElementById('workGrid');
+  var cards = Array.prototype.slice.call(workGrid.querySelectorAll('.work-card'));
+  var searchInput = document.getElementById('workSearch');
+  var filterEmpty = document.getElementById('filterEmpty');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all') || (card.dataset.cat === activeFilter);
+      var keyOk = (q === '') || (card.dataset.key.toLowerCase().indexOf(q) > -1) || card.textContent.toLowerCase().indexOf(q) > -1;
+      var show = catOk && keyOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    filterEmpty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 + 收藏 */
+  workGrid.addEventListener('click', function(e){
+    var btn = e.target.closest('button');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var numEl = btn.querySelector('.n');
+      var base = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = base;
+        showToast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = base + 1;
+        showToast('感谢你的点赞');
+      }
+    }
+
+    if(btn.classList.contains('fav')){
+      var on = btn.classList.toggle('faved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href.split('#')[0];
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('页面链接已复制');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏');
+    }
+    document.body.removeChild(ta);
+  }
+
+  /* 需求弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  var modalClose = document.getElementById('modalClose');
+  var modalForm = document.getElementById('modalForm');
+  function openModal(){ modalMask.classList.add('show'); document.getElementById('reqName').focus(); }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  document.getElementById('openModal').addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  modalForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('reqName').value.trim();
+    var contact = document.getElementById('reqContact').value.trim();
+    var desc = document.getElementById('reqDesc').value.trim();
+    if(!name || !contact || !desc){
+      showToast('请完整填写称呼、邮箱与需求描述');
+      return;
+    }
+    if(contact.indexOf('@') < 1){
+      showToast('邮箱格式似乎不正确，请检查');
+      return;
+    }
+    modalForm.reset();
+    closeModal();
+    showToast('需求已提交，我们会尽快与你联系');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
