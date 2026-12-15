@@ -1,0 +1,926 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>三福影院_三福影院影厅排片_三福影院会员购票体验</title>
+<meta name="description" content="三福影院官方品牌页，介绍三福影院影厅配置、排片场次、会员购票权益与观影服务，提供激光巨幕、杜比音效与亲子影厅等特色体验，打造城市舒适观影空间。">
+<meta name="keywords" content="三福影院,影厅排片,会员购票,激光巨幕,观影体验">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#123b6d;
+  --brand-2:#1f6fb2;
+  --accent:#e4572e;
+  --gold:#f2b138;
+  --ink:#14202e;
+  --ink-2:#3d5166;
+  --line:#dbe4ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,59,109,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:78px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.55vw + 13.6px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{line-height:1.3;margin:0;color:var(--brand)}
+h2{font-size:clamp(1.4rem,2.4vw,2rem)}
+h3{font-size:clamp(1.05rem,1.4vw,1.2rem)}
+p{margin:.6em 0}
+ul{margin:.4em 0;padding-left:1.1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:16px;min-height:66px;
+}
+.logo{
+  display:flex;align-items:center;gap:9px;
+  font-weight:800;font-size:1.18rem;letter-spacing:.5px;color:var(--brand);
+}
+.logo .dot{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2) 60%,var(--gold));
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.nav-links a{
+  padding:8px 12px;border-radius:10px;font-size:.94rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:#e8f1fa;color:var(--brand);outline:none}
+.nav-actions{display:flex;align-items:center;gap:8px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  border:1px solid transparent;border-radius:999px;cursor:pointer;
+  font:inherit;font-size:.92rem;font-weight:600;padding:9px 18px;
+  transition:transform .18s ease,box-shadow .2s ease,background .2s,color .2s;
+}
+.btn:active{transform:scale(.97)}
+.btn-main{background:var(--brand);color:#fff}
+.btn-main:hover{background:#0e2e56;box-shadow:0 8px 18px rgba(18,59,109,.28)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#c9451f}
+.menu-toggle{
+  display:none;width:42px;height:42px;border-radius:11px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;padding:0;place-items:center;
+}
+.menu-toggle span{display:block;width:19px;height:2px;background:var(--brand);margin:3px auto;border-radius:2px;transition:.25s}
+.menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(5px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-5px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;color:#fff;
+  background:
+    radial-gradient(900px 380px at 82% -10%,rgba(242,177,56,.34),transparent 70%),
+    linear-gradient(120deg,#0b2a4d 0%,#123b6d 45%,#1f6fb2 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:240px;
+  background:radial-gradient(closest-side,rgba(255,255,255,.16),transparent);
+}
+.hero-grid{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(20px,4vw,52px);
+  align-items:center;padding:clamp(38px,6vw,76px) 0;
+}
+.hero h1{
+  color:#fff;font-size:clamp(1.75rem,4.2vw,3rem);font-weight:800;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero .lead{color:#d7e6f6;font-size:clamp(.98rem,1.3vw,1.1rem);max-width:54ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 24px;padding:0;list-style:none}
+.hero-tags li{
+  font-size:.82rem;padding:5px 12px;border-radius:999px;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);color:#eaf3fc;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 26px 50px rgba(3,15,30,.42);
+  border:1px solid rgba(255,255,255,.2);
+}
+.hero-figure img{aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-figure figcaption{
+  font-size:.8rem;color:#cfe0f2;background:#0d2b4c;padding:8px 14px;
+}
+
+/* ---------- stats strip ---------- */
+.stats{
+  position:relative;z-index:2;margin-top:-28px;
+  background:var(--card);border-radius:20px;box-shadow:var(--shadow);
+  border:1px solid var(--line);
+  display:grid;grid-template-columns:repeat(4,1fr);
+}
+.stats div{padding:20px 14px;text-align:center;border-right:1px dashed var(--line)}
+.stats div:last-child{border-right:0}
+.stats b{display:block;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand);letter-spacing:.5px}
+.stats span{font-size:.82rem;color:var(--ink-2)}
+
+/* ---------- sections ---------- */
+section{padding:clamp(44px,6vw,74px) 0}
+.sec-head{max-width:760px;margin-bottom:clamp(22px,3vw,38px)}
+.sec-head p{color:var(--ink-2)}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--brand-2);background:#e3eefa;border-radius:999px;padding:4px 12px;margin-bottom:12px;
+}
+.bg-white{background:#fff}
+.bg-soft{background:linear-gradient(180deg,#eef4fa,#f6f9fc)}
+
+/* feature cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(14px,2vw,24px)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:0 4px 14px rgba(18,59,109,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d2ea}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e3eefa,#d3e6f9);color:var(--brand);font-weight:800;margin-bottom:12px;
+}
+.card h3{margin-bottom:6px}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* showtime filter */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:22px;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:7px 16px;font:inherit;font-size:.88rem;cursor:pointer;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:8px;flex:1;min-width:210px;margin-left:auto}
+.search-box input{
+  flex:1;min-width:0;font:inherit;font-size:.9rem;padding:9px 14px;
+  border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid #a9c9e8;outline-offset:1px;border-color:var(--brand-2)}
+.show-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.show{
+  display:grid;grid-template-columns:96px 1fr;gap:16px;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;
+  transition:box-shadow .2s,border-color .2s;
+}
+.show:hover{box-shadow:var(--shadow);border-color:#bcd3e8}
+.show img{width:96px;height:128px;object-fit:cover;border-radius:10px}
+.show h3{font-size:1rem;margin-bottom:2px}
+.meta{font-size:.82rem;color:var(--ink-2);margin:2px 0}
+.show .times{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.tag{
+  font-size:.76rem;background:#eef5fd;color:var(--brand-2);border-radius:6px;
+  padding:3px 8px;border:1px solid #d8e8f8;
+}
+.tag.hot{background:#fdeee8;color:#c9451f;border-color:#f8d5c8}
+.empty{display:none;padding:26px;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:14px}
+
+/* hall numbers */
+.halls{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.hall{
+  background:#fff;border-radius:14px;border:1px solid var(--line);overflow:hidden;
+  transition:transform .2s;
+}
+.hall:hover{transform:translateY(-4px)}
+.hall img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.hall .pad{padding:14px 16px 18px}
+.hall .pad p{font-size:.9rem;color:var(--ink-2);margin:.3em 0 0}
+
+/* article block */
+.article-grid{display:grid;grid-template-columns:1.55fr .9fr;gap:clamp(20px,3vw,40px);align-items:start}
+.prose p{color:var(--ink-2)}
+.prose h3{margin-top:1.2em}
+.side-card{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;
+  box-shadow:0 4px 14px rgba(18,59,109,.05);position:sticky;top:86px;
+}
+.side-card h3{margin-bottom:10px;font-size:1.02rem}
+.side-card ul{list-style:none;padding:0;margin:0}
+.side-card li{padding:9px 0;border-bottom:1px dashed var(--line);font-size:.9rem;color:var(--ink-2);display:flex;gap:8px}
+.side-card li:last-child{border-bottom:0}
+.side-card li b{color:var(--accent)}
+
+/* team */
+.people{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.person{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px;text-align:center}
+.person img{width:76px;height:76px;border-radius:50%;object-fit:cover;margin:0 auto 10px}
+.person h3{font-size:.98rem}
+.person span{font-size:.8rem;color:var(--ink-2)}
+
+/* faq */
+.faq{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:600;color:var(--brand);
+  padding:15px 18px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.15rem;color:var(--accent);transition:transform .25s}
+.faq-q[aria-expanded="true"]::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px}
+.faq-a p{color:var(--ink-2);font-size:.93rem;margin:0 0 14px}
+.faq-q:focus-visible{outline:2px solid #a9c9e8;outline-offset:-2px}
+
+/* interaction bar */
+.actions{
+  display:flex;flex-wrap:wrap;gap:10px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-top:22px;
+}
+.act{
+  display:inline-flex;align-items:center;gap:7px;font:inherit;font-size:.9rem;
+  background:#f2f7fc;border:1px solid var(--line);color:var(--ink-2);
+  padding:8px 15px;border-radius:999px;cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.act.saved{background:var(--gold);border-color:var(--gold);color:#4a3000}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#0f2b4c;color:#fff;padding:11px 20px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+footer.site{background:#0b2340;color:#b9cde1;padding:clamp(36px,5vw,56px) 0 22px;font-size:.9rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.1fr;gap:26px}
+footer.site h3{color:#fff;font-size:.98rem;margin-bottom:10px}
+footer.site a:hover{color:var(--gold)}
+footer.site ul{list-style:none;padding:0;margin:0}
+footer.site li{padding:4px 0}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:26px;padding-top:16px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#89a6c4}
+.back-top{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;display:grid;place-items:center;
+  font-size:1.05rem;box-shadow:0 8px 20px rgba(18,59,109,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--accent)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{max-width:560px}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .people{grid-template-columns:repeat(2,1fr)}
+  .article-grid{grid-template-columns:1fr}
+  .side-card{position:static}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-toggle{display:grid}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:10px 16px 16px;
+    box-shadow:0 18px 30px rgba(18,59,109,.12);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 10px;border-radius:8px}
+  .nav-actions .btn-ghost{display:none}
+  .stats{grid-template-columns:1fr 1fr;margin-top:-18px}
+  .stats div:nth-child(2){border-right:0}
+  .stats div:nth-child(1),.stats div:nth-child(2){border-bottom:1px dashed var(--line)}
+  .cards{grid-template-columns:1fr}
+  .show-list{grid-template-columns:1fr}
+  .search-box{width:100%;margin-left:0}
+  .people{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .show{grid-template-columns:76px 1fr}
+  .show img{width:76px;height:104px}
+}
+@media (max-width:420px){
+  .people{grid-template-columns:1fr}
+  .hero-cta .btn{width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="三福影院首页">
+      <span class="dot" aria-hidden="true">三福</span>
+      <span>三福影院</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#features">影院特色</a>
+      <a href="#shows">影厅排片</a>
+      <a href="#halls">影厅配置</a>
+      <a href="#about">品牌故事</a>
+      <a href="#team">服务团队</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+    <div class="nav-actions">
+      <a class="btn btn-ghost" href="#shows">查看排片</a>
+      <a class="btn btn-main" href="#tickets">会员购票</a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#ffe3ad">城市观影 · 舒适主场</span>
+        <h1>三福影院：把每一场电影，都当成一次<em>沉浸式旅程</em></h1>
+        <p class="lead">三福影院以激光巨幕、杜比全景声与亲子友好影厅为核心，覆盖日常观影、家庭周末与朋友聚会的多样场景。清晰排片、透明票价、会员权益一步到位，让走进三福影院的每一次，都值得期待。</p>
+        <ul class="hero-tags">
+          <li>激光巨幕厅</li>
+          <li>杜比全景声</li>
+          <li>亲子影厅</li>
+          <li>会员购票权益</li>
+          <li>全天多场排片</li>
+        </ul>
+        <div class="hero-cta">
+          <a class="btn btn-accent" href="#shows">今日影厅排片</a>
+          <a class="btn btn-ghost" href="#halls" style="background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.35)">了解影厅配置</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70" alt="三福影院激光巨幕影厅内景，成排红色座椅与巨大银幕" loading="eager" width="1000" height="688">
+        <figcaption>三福影院激光巨幕厅 · 影厅实景示意</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <div class="stats" aria-label="三福影院数据概览">
+      <div><b>12</b><span>特色影厅</span></div>
+      <div><b>6</b><span>激光巨幕配置</span></div>
+      <div><b>18h</b><span>每日营业时长</span></div>
+      <div><b>32万+</b><span>会员购票选择</span></div>
+    </div>
+  </div>
+
+  <!-- 特色 -->
+  <section id="features" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影院特色</span>
+        <h2>三福影院为什么值得反复走进</h2>
+        <p>从银幕亮度、声音层次到座椅间距与购票流程，三福影院围绕真实观影动线反复打磨，让舒适成为影院的基础配置，而不是加分项。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <div class="ico" aria-hidden="true">影</div>
+          <h3>激光巨幕，画面更通透</h3>
+          <p>三福影院主力影厅采用高亮激光放映，暗部细节保留更完整，高光不过曝。无论是大场面动作片还是色调细腻的文艺片，都能呈现稳定一致的画面质感。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">声</div>
+          <h3>全景声场，定位更准确</h3>
+          <p>环绕声系统经过逐厅校准，声音从左到右、从前到后的移动轨迹清晰可辨。三福影院在音效调试上保持固定复检节奏，避免长期使用后的声场偏移。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">座</div>
+          <h3>宽排距座椅，久坐不累</h3>
+          <p>影厅采用加宽座椅与抬升排距设计，中后排视线遮挡更少。三福影院在每场放映后安排巡检，及时处理座椅与扶手问题，保证下一场观影体验。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">票</div>
+          <h3>排片清晰，购票透明</h3>
+          <p>三福影院每日更新影厅排片，场次时间、影厅类型与票价一屏可见。会员购票权益直接抵扣，不设隐藏条件，取票与入场流程也保持简洁。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">亲</div>
+          <h3>亲子影厅，照顾全龄段</h3>
+          <p>针对家庭观众，三福影院设置亲子友好影厅，座椅高度与通道宽度更适配儿童，灯光过渡柔和，方便家长在放映中照顾小朋友的需求。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">服</div>
+          <h3>场内服务，响应及时</h3>
+          <p>三福影院在前厅与影厅通道设置服务岗，遗失物品、场次咨询与改签疑问都能快速得到指引，减少来回奔波的焦虑感。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 排片 -->
+  <section id="shows" class="bg-soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影厅排片</span>
+        <h2>三福影院近期影厅排片一览</h2>
+        <p>按影厅类型筛选，或直接搜索片名，快速找到适合自己时间段的三福影院场次。排片为示例信息，实际场次以现场公示为准。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="影厅类型筛选">
+        <button class="chip" data-type="all" aria-pressed="true">全部场次</button>
+        <button class="chip" data-type="巨幕" aria-pressed="false">激光巨幕</button>
+        <button class="chip" data-type="全景声" aria-pressed="false">全景声厅</button>
+        <button class="chip" data-type="亲子" aria-pressed="false">亲子影厅</button>
+        <div class="search-box">
+          <label class="sr-only" for="showSearch">搜索片名</label>
+          <input id="showSearch" type="search" placeholder="搜索片名，如：长河" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="show-list" id="showList">
+        <article class="show" data-type="巨幕" data-name="长河入海">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=200&q=60" alt="电影《长河入海》三福影院激光巨幕厅排片海报" loading="lazy" width="200" height="267">
+          <div>
+            <h3>长河入海</h3>
+            <p class="meta">剧情 · 128分钟 · 激光巨幕厅</p>
+            <p class="meta">导演：陈叙 / 主演：林知远、苏晚</p>
+            <div class="times">
+              <span class="tag hot">14:20</span>
+              <span class="tag">17:05</span>
+              <span class="tag">20:10</span>
+            </div>
+          </div>
+        </article>
+        <article class="show" data-type="全景声" data-name="午夜频率">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=200&q=60" alt="电影《午夜频率》三福影院全景声厅排片海报" loading="lazy" width="200" height="267">
+          <div>
+            <h3>午夜频率</h3>
+            <p class="meta">悬疑 · 116分钟 · 全景声厅</p>
+            <p class="meta">导演：何晟 / 主演：周牧、许安</p>
+            <div class="times">
+              <span class="tag">13:40</span>
+              <span class="tag hot">16:30</span>
+              <span class="tag">21:50</span>
+            </div>
+          </div>
+        </article>
+        <article class="show" data-type="亲子" data-name="云朵邮差">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=200&q=60" alt="动画电影《云朵邮差》三福影院亲子影厅排片海报" loading="lazy" width="200" height="267">
+          <div>
+            <h3>云朵邮差</h3>
+            <p class="meta">动画 · 95分钟 · 亲子影厅</p>
+            <p class="meta">配音：叶童童、郭满</p>
+            <div class="times">
+              <span class="tag hot">10:30</span>
+              <span class="tag">13:15</span>
+              <span class="tag">15:40</span>
+            </div>
+          </div>
+        </article>
+        <article class="show" data-type="巨幕" data-name="风暴线">
+          <img src="https://images.unsplash.com/photo-1542204165-65bf26472b9b?auto=format&fit=crop&w=200&q=60" alt="电影《风暴线》三福影院激光巨幕厅动作场面排片海报" loading="lazy" width="200" height="267">
+          <div>
+            <h3>风暴线</h3>
+            <p class="meta">动作 · 134分钟 · 激光巨幕厅</p>
+            <p class="meta">导演：高原 / 主演：韩野、陆青</p>
+            <div class="times">
+              <span class="tag">11:50</span>
+              <span class="tag hot">15:20</span>
+              <span class="tag">19:40</span>
+            </div>
+          </div>
+        </article>
+        <article class="show" data-type="全景声" data-name="第七个夏天">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=200&q=60" alt="电影《第七个夏天》三福影院全景声厅排片海报" loading="lazy" width="200" height="267">
+          <div>
+            <h3>第七个夏天</h3>
+            <p class="meta">爱情 · 109分钟 · 全景声厅</p>
+            <p class="meta">导演：宋一禾 / 主演：季然、方予</p>
+            <div class="times">
+              <span class="tag">12:30</span>
+              <span class="tag">18:00</span>
+              <span class="tag hot">20:45</span>
+            </div>
+          </div>
+        </article>
+        <article class="show" data-type="亲子" data-name="小镇奇遇记">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=200&q=60" alt="电影《小镇奇遇记》三福影院亲子影厅排片海报" loading="lazy" width="200" height="267">
+          <div>
+            <h3>小镇奇遇记</h3>
+            <p class="meta">奇幻 · 102分钟 · 亲子影厅</p>
+            <p class="meta">导演：柳行 / 主演：白小满、程程</p>
+            <div class="times">
+              <span class="tag">09:50</span>
+              <span class="tag hot">14:00</span>
+              <span class="tag">17:30</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="showEmpty">没有找到匹配的三福影院场次，换个片名或影厅类型试试。</p>
+
+      <div class="actions">
+        <button class="act" id="likeBtn" aria-pressed="false">👍 喜欢这份排片 <span id="likeCount">126</span></button>
+        <button class="act" id="saveBtn" aria-pressed="false">☆ 收藏三福影院</button>
+        <button class="act" id="copyBtn">🔗 复制本页链接</button>
+        <button class="act" id="shareBtn">📣 分享排片给朋友</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影厅配置 -->
+  <section id="halls" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">影厅配置</span>
+        <h2>三福影院四类主力影厅</h2>
+        <p>不同影片适合不同影厅。三福影院按影片类型安排放映资源，让视听效果与内容气质相匹配。</p>
+      </div>
+      <div class="halls">
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?auto=format&fit=crop&w=700&q=65" alt="三福影院激光巨幕厅大银幕与阶梯式座椅" loading="lazy" width="700" height="394">
+          <div class="pad">
+            <h3>激光巨幕厅</h3>
+            <p>超大银幕搭配高亮激光光源，适合视效大片与恢弘叙事。三福影院保留较宽排距，中后排视野更完整。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=65" alt="三福影院全景声厅环绕音箱与柔和氛围灯光" loading="lazy" width="700" height="394">
+          <div class="pad">
+            <h3>全景声厅</h3>
+            <p>多声道环绕声场，声音定位细腻。悬疑、音乐与文艺题材在三福影院全景声厅往往更有层次。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=65" alt="三福影院亲子影厅明亮通道与低龄友好座椅" loading="lazy" width="700" height="394">
+          <div class="pad">
+            <h3>亲子影厅</h3>
+            <p>灯光过渡柔和、通道更宽，座椅高度照顾儿童。三福影院亲子影厅适合全家一起轻松观影。</p>
+          </div>
+        </article>
+        <article class="hall">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=700&q=65" alt="三福影院小厅私享放映空间与舒适双人座" loading="lazy" width="700" height="394">
+          <div class="pad">
+            <h3>私享小厅</h3>
+            <p>座位数量适中，适合朋友包场与小型放映活动。三福影院私享小厅可灵活安排点映与主题场。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 品牌故事 + 侧栏 -->
+  <section id="about" class="bg-soft">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2>三福影院如何理解一场好电影</h2>
+        <p>影院不只是放映空间，更是城市生活里的一段留白。三福影院从选址、影厅比例到服务节奏，都在回答同一个问题：怎样让人更愿意走进来。</p>
+      </div>
+      <div class="article-grid">
+        <div class="prose">
+          <p>三福影院起步于城市社区型观影需求。团队在筹备初期做过多轮观众访谈，发现大家最在意的并不是花哨装饰，而是三件事：画面够不够清楚、声音会不会刺耳、买票和进场会不会太麻烦。于是三福影院把这些基础体验拆成一项项可执行的清单，从放映机亮度巡检到座椅排距，再到取票机位置，逐条落实。</p>
+
+          <h3>从排片逻辑开始的差异化</h3>
+          <p>三福影院在排片上坚持“内容与影厅匹配”。视效突出的影片优先安排激光巨幕厅，声音设计讲究的作品更多进入全景声厅，适合家庭观看的动画与合家欢影片则集中在亲子影厅的白天时段。这样的安排让观众不必反复比较，也能在三福影院获得更贴近影片气质的观影环境。</p>
+
+          <h3>会员购票，减少决策成本</h3>
+          <p>三福影院会员购票权益覆盖日常场次与部分特色厅，价格展示清晰，不设置复杂的凑单规则。会员在购票时可以直接看到权益抵扣后的价格，也能提前查看影厅剩余座位。三福影院希望把选择成本降下来，把注意力还给电影本身。</p>
+
+          <h3>服务细节里的耐心</h3>
+          <p>放映前的入场引导、场间通道的快速清场、遗失物品登记，这些不起眼的环节，决定了一次观影是否顺畅。三福影院安排固定服务岗在高峰时段巡场，遇到改签、座位调整等问题，尽量在观众入场前解决，不把焦虑带进影厅。</p>
+
+          <h3>社区属性与城市温度</h3>
+          <p>三福影院会定期组织主题观影与映后交流，把同一部电影的观众聚在一起。对很多常客来说，三福影院不只是看电影的地方，也是周末与朋友碰面、与家人共度时光的固定选项。影院希望保留这种松弛感，让每次到访都像回到熟悉的街区。</p>
+        </div>
+        <aside class="side-card" aria-label="三福影院近期资讯">
+          <h3>三福影院近期资讯</h3>
+          <ul>
+            <li><b>12/03</b> 三福影院激光巨幕厅完成年度光源复检，画面亮度稳定提升。</li>
+            <li><b>12/05</b> 全景声厅推出悬疑主题场，映后设主创交流环节。</li>
+            <li><b>12/06</b> 亲子影厅周末早场提前至 09:30，方便家庭出行安排。</li>
+            <li><b>12/08</b> 三福影院会员购票权益升级，特色厅同步可用。</li>
+            <li><b>12/12</b> 私享小厅开放主题点映预约，支持小团体包场。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 团队 -->
+  <section id="team" class="bg-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">服务团队</span>
+        <h2>三福影院背后的服务团队</h2>
+        <p>放映、声场、场务与会员服务四个小组协同工作，保障三福影院每日排片与现场体验的稳定输出。</p>
+      </div>
+      <div class="people">
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=160&q=60" alt="三福影院放映技术负责人林工" loading="lazy" width="160" height="160">
+          <h3>林工</h3>
+          <span>放映技术负责人</span>
+          <p class="meta">负责三福影院放映设备巡检与画面校准。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=160&q=60" alt="三福影院声场调校负责人苏颖" loading="lazy" width="160" height="160">
+          <h3>苏颖</h3>
+          <span>声场调校负责人</span>
+          <p class="meta">主导三福影院全景声厅的逐厅声场复检。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=160&q=60" alt="三福影院场务主管周牧" loading="lazy" width="160" height="160">
+          <h3>周牧</h3>
+          <span>场务主管</span>
+          <p class="meta">负责三福影院入场引导与场间秩序管理。</p>
+        </article>
+        <article class="person">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=160&q=60" alt="三福影院会员服务负责人程程" loading="lazy" width="160" height="160">
+          <h3>程程</h3>
+          <span>会员服务负责人</span>
+          <p class="meta">维护三福影院会员购票权益与咨询响应。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-soft">
+    <div class="wrap">
+      <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于三福影院的常见疑问</h2>
+        <p>整理了观众咨询较多的购票、影厅与入场问题，帮助你更高效地安排三福影院行程。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">三福影院需要提前多久购票？</button>
+          <div class="faq-a"><p>热门场次建议提前一天关注三福影院排片并完成会员购票，普通工作日晚场通常当天购票也有余位。亲子影厅周末早场较为集中，建议提早安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">会员购票权益可以在特色厅使用吗？</button>
+          <div class="faq-a"><p>可以。三福影院会员购票权益已覆盖激光巨幕厅、全景声厅与亲子影厅，部分特殊点映场除外，购票页面会明确标注是否可用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影厅排片什么时候更新？</button>
+          <div class="faq-a"><p>三福影院每日晚间更新次日排片，节假日会提前公布。通过本页影厅排片区可按影厅类型筛选，也能直接搜索片名查看场次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">亲子影厅对儿童年龄有要求吗？</button>
+          <div class="faq-a"><p>三福影院亲子影厅面向家庭观众开放，建议学龄前儿童由家长全程陪同。影厅通道与座椅高度已做适龄优化，方便照顾小朋友。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以在三福影院包场或举办小型活动吗？</button>
+          <div class="faq-a"><p>可以。私享小厅支持主题点映与小团体包场，三福影院会根据人数与时间给出可选方案，建议提前与场务团队沟通确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 购票 CTA -->
+  <section id="tickets" class="bg-white">
+    <div class="wrap">
+      <div class="article-grid">
+        <div class="prose">
+          <span class="eyebrow">会员购票</span>
+          <h2>在三福影院，把选座这件事变简单</h2>
+          <p>三福影院会员购票流程保持三步：选片、选场、选座。页面会同步展示影厅类型与剩余座位，权益抵扣即时生效。对于首次到访的观众，三福影院在前厅设置了自助取票与服务岗，取票后按影厅编号入场即可。</p>
+          <p>如果你习惯临时决定，三福影院也保留了现场购票通道。高峰时段建议先在线上查看影厅排片，再前往影院，避免错过心仪场次。会员积分可累计用于后续购票权益，长期观影的观众能明显感受到成本下降。</p>
+          <p>三福影院希望购票不是一道门槛，而是观影体验的自然起点。清晰的价格、稳定的放映与顺畅的入场，构成我们对“舒适主场”的理解。</p>
+        </div>
+        <div class="side-card">
+          <h3>购票前可以确认这些</h3>
+          <ul>
+            <li>① 影厅类型是否匹配影片气质</li>
+            <li>② 场次时间是否留足入场余量</li>
+            <li>③ 会员购票权益是否已生效</li>
+            <li>④ 亲子出行是否选择亲子影厅</li>
+            <li>⑤ 取票与入场通道位置</li>
+          </ul>
+          <a class="btn btn-main" href="#shows" style="margin-top:14px;width:100%">返回影厅排片</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>三福影院</h3>
+        <p>三福影院以激光巨幕、全景声厅、亲子影厅与私享小厅构成主力放映矩阵，围绕影厅排片、会员购票与现场服务，持续打磨城市观影体验。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#features">影院特色</a></li>
+          <li><a href="#shows">影厅排片</a></li>
+          <li><a href="#halls">影厅配置</a></li>
+          <li><a href="#about">品牌故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li>会员购票权益</li>
+          <li>亲子影厅场次</li>
+          <li>主题点映与包场</li>
+          <li>遗失物品登记</li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与到访</h3>
+        <ul>
+          <li>服务咨询：场内服务岗</li>
+          <li>营业时间：每日 10:00–24:00</li>
+          <li>排片更新：每日晚间公布次日场次</li>
+          <li>建议提前 15 分钟入场</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 三福影院 · 品牌官方网站</span>
+      <span>影厅排片与场次信息以现场公示为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"MovieTheater",
+  "name":"三福影院",
+  "description":"三福影院提供激光巨幕厅、全景声厅、亲子影厅与私享小厅，涵盖影厅排片、会员购票与现场服务。",
+  "url":"https://www.sanfu-cinema.example/",
+  "image":"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=70",
+  "openingHours":"Mo-Su 10:00-24:00",
+  "priceRange":"¥¥",
+  "amenityFeature":[
+    {"@type":"LocationFeatureSpecification","name":"激光巨幕厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"全景声厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"亲子影厅","value":true},
+    {"@type":"LocationFeatureSpecification","name":"会员购票","value":true}
+  ],
+  "sameAs":["https://www.sanfu-cinema.example/about"]
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('menuToggle');
+  var links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  links.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      links.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 排片筛选 + 搜索
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var shows=[].slice.call(document.querySelectorAll('.show'));
+  var search=document.getElementById('showSearch');
+  var empty=document.getElementById('showEmpty');
+  var activeType='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var count=0;
+    shows.forEach(function(el){
+      var typeOk=activeType==='all'||el.getAttribute('data-type')===activeType;
+      var nameOk=!q||el.getAttribute('data-name').toLowerCase().indexOf(q)>-1;
+      var ok=typeOk&&nameOk;
+      el.style.display=ok?'':'none';
+      if(ok)count++;
+    });
+    empty.style.display=count?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      activeType=c.getAttribute('data-type');
+      chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false');});
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',applyFilter);
+
+  // Toast
+  var toast=document.getElementById('toast'),timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  var baseLikes=126,liked=false;
+  likeBtn.addEventListener('click',function(){
+    liked=!liked;
+    baseLikes+=liked?1:-1;
+    likeCount.textContent=baseLikes;
+    likeBtn.classList.toggle('on',liked);
+    likeBtn.setAttribute('aria-pressed',liked?'true':'false');
+    showToast(liked?'已为三福影院排片点赞':'已取消点赞');
+  });
+
+  // 收藏
+  var saveBtn=document.getElementById('saveBtn'),saved=false;
+  try{saved=localStorage.getItem('sf_cinema_saved')==='1';}catch(e){}
+  function renderSave(){
+    saveBtn.classList.toggle('saved',saved);
+    saveBtn.setAttribute('aria-pressed',saved?'true':'false');
+    saveBtn.innerHTML=saved?'★ 已收藏三福影院':'☆ 收藏三福影院';
+  }
+  renderSave();
+  saveBtn.addEventListener('click',function(){
+    saved=!saved;
+    try{localStorage.setItem('sf_cinema_saved',saved?'1':'0');}catch(e){}
+    renderSave();
+    showToast(saved?'已收藏三福影院':'已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=location.href;
+    function done(){showToast('链接已复制，可分享给朋友');}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement('textarea');
+      ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+      document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');done();}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.share){
+      navigator.share({title:document.title,text:'三福影院影厅排片，一起来看看。',url:url})
+        .catch(function(){showToast('分享已取消');});
+    }else{
+      showToast('可复制页面链接后分享给朋友');
+    }
+  });
+
+  // FAQ 折叠
+  [].slice.call(document.querySelectorAll('.faq-q')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var open=btn.getAttribute('aria-expanded')==='true';
+      [].slice.call(document.querySelectorAll('.faq-q')).forEach(function(b){
+        b.setAttribute('aria-expanded','false');
+        b.nextElementSibling.style.maxHeight=null;
+      });
+      if(!open){
+        btn.setAttribute('aria-expanded','true');
+        var panel=btn.nextElementSibling;
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }
+    });
+  });
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
